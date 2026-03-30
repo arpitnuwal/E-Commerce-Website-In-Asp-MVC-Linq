@@ -1,0 +1,172 @@
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.dll.config
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.pdb
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\WebGrease.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.pdb
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.xml
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.dll
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.pdb
+C:\Users\Zulfiqar Akram\documents\visual studio 2013\Projects\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csprojResolveAssemblyReference.cache
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.dll.config
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.pdb
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Microsoft.Web.Infrastructure.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\WebGrease.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.pdb
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.xml
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csprojAssemblyReference.cache
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csproj.CoreCompileInputs.cache
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csproj.CopyComplete
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.dll
+F:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.pdb
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.pdb
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Microsoft.Web.Infrastructure.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\WebGrease.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.pdb
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.xml
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csprojResolveAssemblyReference.cache
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.dll
+D:\virtual product\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.pdb
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.pdb
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Microsoft.Web.Infrastructure.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\mscorlib.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Net.Http.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Net.Http.WebRequest.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\WebGrease.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Net.Http.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Net.Http.WebRequest.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.pdb
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.xml
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\normidna.nlp
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\normnfc.nlp
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\normnfd.nlp
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\normnfkc.nlp
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\normnfkd.nlp
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csprojResolveAssemblyReference.cache
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.dll
+E:\arpit nuwal\arpit nuwal backup\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.pdb
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.pdb
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Microsoft.Web.Infrastructure.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\WebGrease.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\EntityFramework.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\PagedList.Mvc.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Helpers.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Mvc.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Optimization.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.Razor.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Deployment.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\System.Web.WebPages.Razor.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Antlr3.Runtime.pdb
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Newtonsoft.Json.xml
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.dll
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.pdb
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\bin\Khareedo.dll.config
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csproj.AssemblyReference.cache
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csproj.CoreCompileInputs.cache
+E:\mvc\E-Commerce-Website-master\Client Side\ClientSide-Kahreedo.pk\Kahreedo\obj\Debug\Khareedo.csproj.CopyComplete
